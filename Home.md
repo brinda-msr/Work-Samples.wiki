@@ -1,10 +1,41 @@
-# Chatbots in the Virtual World- Title
-## Subtitle
-### h3 tag
-Table creating
+# User Manual
+## How to use Calculator in Mobile
 
-|S.No|Name|Roll No|
+The calculator application available on mobile helps to do mathematical calculations speedily so that it will minimize the work of manual calculation.
+
+This user manual covers how to open the calculator application on mobile, the features of the calculator, and how to do basic calculations in the mobile calculator.
+
+### Features of Calculator
+
+Two tabs are available in the Calculator app. They are:
+
+* Calculate -  Used for basic mathematical calculation
+* Exchange rate – Converting dollar to INR values.
+
+The below table describes the features that are available in the calculator app keypad:
+|Symbols|Name|Description|
 ---|---|---
-|1|Anju|001|
-|2|Aarthy|002|
-|3|Banu|003|
+| 0 - 9 | Keypad Digits|Input numbers for calculation|
+| + | Addition|Add numbers|
+| - | Subtraction|Substract numbers|
+| × | Multiplication|Multiply numbers|
+| = | Equals|Gives result|
+| ÷ | Division|Divide numbers|
+| +/- | Plus/Minus |Change the number to plus/minus which is on the screen |
+| <¬ | Backspace | Delete numbers one by one |
+| AC | All Clear|Clear all numbers on the screen |
+| mc | Memory clear |Clears numbers in memory registry |
+| m+ | Memory plus | Add current display number with the number stored in the memory |
+| m- | Memory Minus |Subtracts current display numbers with the number stored in the memory |
+| mr | Memory recall | Recall current memory register value |
+| . | Decimal point | For entering decimal values |
+
+### How to open a calculator on mobile
+
+|1. Open calculator app on mobile|2. Calculator screen will be opened|
+---|---
+
+
+
+
+
