@@ -46,5 +46,44 @@ The below table describes the features that are available in the calculator app 
 ---|---
 <img src="https://user-images.githubusercontent.com/101622067/159039113-16ca18f7-d65a-43bc-92e0-9c3f508331df.jpeg" width="200" height="400" alt="second_number" align="middle">|<img src="https://user-images.githubusercontent.com/101622067/159039132-f5bd7cd2-ccc7-4e64-af8e-e36b09243019.jpeg" width="200" height="400" alt="equals" align="middle">|
 
+### Subtracting numbers
+|1. Enter the First number |2.Press +|
+---|---
+<img src="https://user-images.githubusercontent.com/101622067/159038612-5e376ed6-999e-4301-b35a-0030dcc635d2.jpeg" width="200" height="400" alt="first_number" align="middle">|<img src="https://user-images.githubusercontent.com/101622067/159039077-cac8a66d-9595-4809-b49b-84184fe23fe3.jpeg" width="200" height="400" alt="second_number" align="middle">|
+
+|3. Enter the Second number|4.Press =|
+---|---
+<img src="https://user-images.githubusercontent.com/101622067/159039113-16ca18f7-d65a-43bc-92e0-9c3f508331df.jpeg" width="200" height="400" alt="second_number" align="middle">|<img src="https://user-images.githubusercontent.com/101622067/159039132-f5bd7cd2-ccc7-4e64-af8e-e36b09243019.jpeg" width="200" height="400" alt="equals" align="middle">|
+
+### Dividing numbers
+|1. Enter the First number |2.Press +|
+---|---
+<img src="https://user-images.githubusercontent.com/101622067/159038612-5e376ed6-999e-4301-b35a-0030dcc635d2.jpeg" width="200" height="400" alt="first_number" align="middle">|<img src="https://user-images.githubusercontent.com/101622067/159039077-cac8a66d-9595-4809-b49b-84184fe23fe3.jpeg" width="200" height="400" alt="second_number" align="middle">|
+
+|3. Enter the Second number|4.Press =|
+---|---
+<img src="https://user-images.githubusercontent.com/101622067/159039113-16ca18f7-d65a-43bc-92e0-9c3f508331df.jpeg" width="200" height="400" alt="second_number" align="middle">|<img src="https://user-images.githubusercontent.com/101622067/159039132-f5bd7cd2-ccc7-4e64-af8e-e36b09243019.jpeg" width="200" height="400" alt="equals" align="middle">|
+
+### Multiplying numbers
+|1. Enter the First number |2.Press +|
+---|---
+<img src="https://user-images.githubusercontent.com/101622067/159038612-5e376ed6-999e-4301-b35a-0030dcc635d2.jpeg" width="200" height="400" alt="first_number" align="middle">|<img src="https://user-images.githubusercontent.com/101622067/159039077-cac8a66d-9595-4809-b49b-84184fe23fe3.jpeg" width="200" height="400" alt="second_number" align="middle">|
+
+|3. Enter the Second number|4.Press =|
+---|---
+<img src="https://user-images.githubusercontent.com/101622067/159039113-16ca18f7-d65a-43bc-92e0-9c3f508331df.jpeg" width="200" height="400" alt="second_number" align="middle">|<img src="https://user-images.githubusercontent.com/101622067/159039132-f5bd7cd2-ccc7-4e64-af8e-e36b09243019.jpeg" width="200" height="400" alt="equals" align="middle">|
+
+### Calculating Percentage
+|1. Enter the First number |2.Press +|
+---|---
+<img src="https://user-images.githubusercontent.com/101622067/159038612-5e376ed6-999e-4301-b35a-0030dcc635d2.jpeg" width="200" height="400" alt="first_number" align="middle">|<img src="https://user-images.githubusercontent.com/101622067/159039077-cac8a66d-9595-4809-b49b-84184fe23fe3.jpeg" width="200" height="400" alt="second_number" align="middle">|
+
+|3. Enter the Second number|4.Press =|
+---|---
+<img src="https://user-images.githubusercontent.com/101622067/159039113-16ca18f7-d65a-43bc-92e0-9c3f508331df.jpeg" width="200" height="400" alt="second_number" align="middle">|<img src="https://user-images.githubusercontent.com/101622067/159039132-f5bd7cd2-ccc7-4e64-af8e-e36b09243019.jpeg" width="200" height="400" alt="equals" align="middle">|
+
+
+
+
 
 
