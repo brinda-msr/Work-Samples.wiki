@@ -47,16 +47,16 @@ The below table describes the features that are available in the calculator app 
 <img src="https://user-images.githubusercontent.com/101622067/159039113-16ca18f7-d65a-43bc-92e0-9c3f508331df.jpeg" width="200" height="400" alt="second_number" align="middle">|<img src="https://user-images.githubusercontent.com/101622067/159039132-f5bd7cd2-ccc7-4e64-af8e-e36b09243019.jpeg" width="200" height="400" alt="equals" align="middle">|
 
 ### Subtracting numbers
-|1. Enter the First number |2.Press +|
+|1. Enter the First number |2.Press -|
 ---|---
-<img src="https://user-images.githubusercontent.com/101622067/159038612-5e376ed6-999e-4301-b35a-0030dcc635d2.jpeg" width="200" height="400" alt="first_number" align="middle">|<img src="https://user-images.githubusercontent.com/101622067/159039077-cac8a66d-9595-4809-b49b-84184fe23fe3.jpeg" width="200" height="400" alt="second_number" align="middle">|
+<img src="https://user-images.githubusercontent.com/101622067/159044098-e3600b17-aad6-4ded-9b6a-fa8bfc2a02d5.jpeg" width="200" height="400" alt="first_number" align="middle">|<img src="https://user-images.githubusercontent.com/101622067/159044140-677dfa4e-fa6f-418a-97e4-e0d8cd3cf51e.jpeg" width="200" height="400" alt="second_number" align="middle">|
 
 |3. Enter the Second number|4.Press =|
 ---|---
-<img src="https://user-images.githubusercontent.com/101622067/159039113-16ca18f7-d65a-43bc-92e0-9c3f508331df.jpeg" width="200" height="400" alt="second_number" align="middle">|<img src="https://user-images.githubusercontent.com/101622067/159039132-f5bd7cd2-ccc7-4e64-af8e-e36b09243019.jpeg" width="200" height="400" alt="equals" align="middle">|
+<img src="https://user-images.githubusercontent.com/101622067/159044195-d04e4baf-b254-49f0-859b-e91d381cafa4.jpeg" width="200" height="400" alt="second_number" align="middle">|<img src="https://user-images.githubusercontent.com/101622067/159044216-c0b6279f-5a43-474a-97db-3471c2aba522.jpeg" width="200" height="400" alt="equals" align="middle">|
 
 ### Dividing numbers
-|1. Enter the First number |2.Press +|
+|1. Enter the First number |2.Press ÷|
 ---|---
 <img src="https://user-images.githubusercontent.com/101622067/159038612-5e376ed6-999e-4301-b35a-0030dcc635d2.jpeg" width="200" height="400" alt="first_number" align="middle">|<img src="https://user-images.githubusercontent.com/101622067/159039077-cac8a66d-9595-4809-b49b-84184fe23fe3.jpeg" width="200" height="400" alt="second_number" align="middle">|
 
@@ -65,7 +65,7 @@ The below table describes the features that are available in the calculator app 
 <img src="https://user-images.githubusercontent.com/101622067/159039113-16ca18f7-d65a-43bc-92e0-9c3f508331df.jpeg" width="200" height="400" alt="second_number" align="middle">|<img src="https://user-images.githubusercontent.com/101622067/159039132-f5bd7cd2-ccc7-4e64-af8e-e36b09243019.jpeg" width="200" height="400" alt="equals" align="middle">|
 
 ### Multiplying numbers
-|1. Enter the First number |2.Press +|
+|1. Enter the First number |2.Press ×|
 ---|---
 <img src="https://user-images.githubusercontent.com/101622067/159038612-5e376ed6-999e-4301-b35a-0030dcc635d2.jpeg" width="200" height="400" alt="first_number" align="middle">|<img src="https://user-images.githubusercontent.com/101622067/159039077-cac8a66d-9595-4809-b49b-84184fe23fe3.jpeg" width="200" height="400" alt="second_number" align="middle">|
 
