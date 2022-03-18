@@ -1,11 +1,11 @@
 # User Manual
-## How to use Calculator in Mobile
+# How to use Calculator in Mobile
 
 The calculator application available on mobile helps to do mathematical calculations speedily so that it will minimize the work of manual calculation.
 
 This user manual covers how to open the calculator application on mobile, the features of the calculator, and how to do basic calculations in the mobile calculator.
 
-### Features of Calculator
+## Features of Calculator
 
 Two tabs are available in the Calculator app. They are:
 
@@ -30,9 +30,15 @@ The below table describes the features that are available in the calculator app 
 | mr | Memory recall | Recall current memory register value |
 | . | Decimal point | For entering decimal values |
 
-### How to open a calculator on mobile
+## How to open a calculator on mobile
 
 |1. Open calculator app on mobile|2. Calculator screen will be opened|
 ---|---
-|<img src="https://user-images.githubusercontent.com/101622067/158979287-84a8633b-fc00-483c-9146-4efcfea58f4d.jpeg" width="200" height="400">|<img src="https://user-images.githubusercontent.com/101622067/158979287-84a8633b-fc00-483c-9146-4efcfea58f4d.jpeg" width="200" height="400">|
+|<img src="https://user-images.githubusercontent.com/101622067/158979287-84a8633b-fc00-483c-9146-4efcfea58f4d.jpeg" width="200" height="400" alt="mobile_screen" align="middle">|<img src="https://user-images.githubusercontent.com/101622067/159035752-54978153-1d59-462d-a4da-8eac65281576.jpeg" width="200" height="400" alt="calc_screen" align="middle">|
+
+## How to do simple calculations in the calculator app
+### Adding numbers
+|1. Enter the First number|2.Press +|
+---|---
+|<img src="https://user-images.githubusercontent.com/101622067/158979287-84a8633b-fc00-483c-9146-4efcfea58f4d.jpeg" width="200" height="400" alt="mobile_screen" align="middle">|<img src="https://user-images.githubusercontent.com/101622067/159035752-54978153-1d59-462d-a4da-8eac65281576.jpeg" width="200" height="400" alt="calc_screen" align="middle">|
 
