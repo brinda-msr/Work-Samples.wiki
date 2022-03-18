@@ -40,5 +40,5 @@ The below table describes the features that are available in the calculator app 
 ### Adding numbers
 |1. Enter the First number|2.Press +|
 ---|---
-|<img src="https://user-images.githubusercontent.com/101622067/158979287-84a8633b-fc00-483c-9146-4efcfea58f4d.jpeg" width="200" height="400" alt="mobile_screen" align="middle">|<img src="https://user-images.githubusercontent.com/101622067/159035752-54978153-1d59-462d-a4da-8eac65281576.jpeg" width="200" height="400" alt="calc_screen" align="middle">|
+|<img src="https://user-images.githubusercontent.com/101622067/159038612-5e376ed6-999e-4301-b35a-0030dcc635d2.jpeg" width="200" height="400" alt="first_number" align="middle">|<img src="https://user-images.githubusercontent.com/101622067/159035752-54978153-1d59-462d-a4da-8eac65281576.jpeg" width="200" height="400" alt="calc_screen" align="middle">|
 
