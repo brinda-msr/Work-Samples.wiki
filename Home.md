@@ -34,6 +34,7 @@ The below table describes the features that are available in the calculator app 
 
 |1. Open calculator app on mobile|2. Calculator screen will be opened|
 ---|---
+![alt text](https://user-images.githubusercontent.com/101622067/158979287-84a8633b-fc00-483c-9146-4efcfea58f4d.jpeg)
 
 
 
