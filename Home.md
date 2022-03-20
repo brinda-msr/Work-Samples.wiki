@@ -1,6 +1,7 @@
 # User Manual
+# How to use Calculator in Mobile
 # Table of Contents
-1. [How to use Calculator in Mobile](#How-to-use-Calculator-in-Mobile)
+1. [Calculator](#Calculator)
 2. [Features of Calculator](#Features-of-Calculator)
 3. [How to open a calculator on mobile](#How-to-open-a-calculator-on-mobile)
 4. [How to do simple calculations in the calculator app](#How-to-do-simple-calculations-in-the-calculator-app)
@@ -10,11 +11,7 @@
 8. [Multiplying numbers](#Multiplying-numbers)
 9. [Calculating Percentage](#Calculating-Percentage)
 
-
-
-
-# How to use Calculator in Mobile
-
+# Calculator
 The calculator application available on mobile helps to do mathematical calculations speedily so that it will minimize the work of manual calculation.
 
 This user manual covers how to open the calculator application on mobile, the features of the calculator, and how to do basic calculations in the mobile calculator.
