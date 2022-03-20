@@ -1,4 +1,18 @@
 # User Manual
+# Table of Contents
+1. [How to use Calculator in Mobile](#How-to-use-Calculator-in-Mobile)
+2. [Features of Calculator](#Features-of-Calculator)
+3. [How to open a calculator on mobile](#How-to-open-a-calculator-on-mobile)
+4. [How to do simple calculations in the calculator app](#How-to-do-simple-calculations-in-the-calculator-app)
+5. [Adding numbers](#Adding-numbers)
+6. [Subtracting numbers](#Subtracting-numbers)
+7. [Dividing numbers](#Dividing-numbers)
+8. [Multiplying numbers](#Multiplying-numbers)
+9. [Calculating Percentage](#Calculating-Percentage)
+
+
+
+
 # How to use Calculator in Mobile
 
 The calculator application available on mobile helps to do mathematical calculations speedily so that it will minimize the work of manual calculation.
@@ -76,9 +90,7 @@ The below table describes the features that are available in the calculator app 
 ### Calculating Percentage
 |1. Enter the number |2. Press %|3.Press =|
 ---|---|---
-<img src="https://user-images.githubusercontent.com/101622067/159045394-358b8081-ec7d-4ccf-b0ea-5b69b5c762bd.jpeg" width="200" height="400" alt="first_number" align="middle">|<img src="https://user-images.githubusercontent.com/101622067/159045410-7aaa4063-f9fc-4c37-8425-bb940aa97c7d.jpeg" width="200" height="400" alt="second_number" align="middle">|<img src="
-***
-https://user-images.githubusercontent.com/101622067/159045414-793844af-aa58-4cff-ac98-fc9deef12389.jpeg" width="200" height="400" alt="second_number" align="middle">|
+<img src="https://user-images.githubusercontent.com/101622067/159045394-358b8081-ec7d-4ccf-b0ea-5b69b5c762bd.jpeg" width="200" height="400" alt="first_number" align="middle">|<img src="https://user-images.githubusercontent.com/101622067/159045410-7aaa4063-f9fc-4c37-8425-bb940aa97c7d.jpeg" width="200" height="400" alt="second_number" align="middle">|<img src="https://user-images.githubusercontent.com/101622067/159045414-793844af-aa58-4cff-ac98-fc9deef12389.jpeg" width="200" height="400" alt="second_number" align="middle">|
 
 
 
